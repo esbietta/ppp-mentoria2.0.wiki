@@ -1,0 +1,14 @@
+
+Ferramenta / Tecnologia | Finalidade
+-- | --
+Node.js / Express | Backend e construção da API
+MongoDB / Mongoose | Banco de dados
+Swagger (OpenAPI) | Documentação dos endpoints
+Mocha + Chai + Supertest | Testes unitários e de integração da API
+Postman | Validação manual de endpoints
+Git / GitHub | Controle de versão
+Jest (opcional) | Testes automatizados alternativos
+
+</div></div><!--EndFragment-->
+</body>
+</html>C<>C<C<C<C<=head3 >>>>
