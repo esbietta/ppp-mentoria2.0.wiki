@@ -1,14 +1,13 @@
+Documentação:
+Swagger/OpenAPI 3.0 – Documentação interativa e completa da API;
+YAML – Formato de configuração da documentação.Backend & Infraestrutura:
 
-Ferramenta / Tecnologia | Finalidade
--- | --
-Node.js / Express | Backend e construção da API
-MongoDB / Mongoose | Banco de dados
-Swagger (OpenAPI) | Documentação dos endpoints
-Mocha + Chai + Supertest | Testes unitários e de integração da API
-Postman | Validação manual de endpoints
-Git / GitHub | Controle de versão
-Jest (opcional) | Testes automatizados alternativos
+Node.js – Ambiente de execução JavaScript no servidor;
+Express.js – Framework para criação e gerenciamento de rotas RESTful;
+JWT (JSON Web Tokens) – Autenticação stateless e controle de sessões;
 
-</div></div><!--EndFragment-->
-</body>
-</html>C<>C<C<C<C<=head3 >>>>
+Testes:
+Mocha – Framework de testes JavaScript;
+Chai – Biblioteca de asserção para testes funcionais;
+SuperTest – Cliente HTTP para testes de integração da API;
+K6 – Ferramenta de testes de performance e carga.
